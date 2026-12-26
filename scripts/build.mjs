@@ -1,4 +1,4 @@
-// Copies the static site into dist/. Tailwind then writes dist/assets/css/styles.css.
+// Copies the static site (including the built assets/css/styles.css) into dist/ for Vercel.
 import { cpSync, mkdirSync, rmSync } from 'node:fs';
 
 const OUT = 'dist';

@@ -6,7 +6,9 @@ Brewing Web Apps & Ideas — เว็บ portfolio ของ puishino
 
 ```
 index.html            หน้าเว็บ (แก้เนื้อหา/ผลงานที่นี่ — รายการผลงานอยู่ใน const projects)
-src/styles.css        Tailwind + CSS ของแบรนด์
+src/styles.css        Tailwind + CSS ของแบรนด์ (ต้นฉบับ)
+assets/css/styles.css CSS ที่ build แล้ว — commit ไว้ให้ดับเบิลคลิก index.html เปิดได้ทันที
+                      แก้ class ใน index.html แล้วต้อง npm run build ใหม่ไฟล์นี้จึงจะอัปเดต
 tailwind.config.js    สีแบรนด์ ฟอนต์ เงา
 assets/brand/         โลโก้ favicon og-cover (ไฟล์อ้างอิงแบรนด์บางไฟล์ไม่ถูก deploy)
 scripts/build.mjs     คัดลอกไฟล์ไป dist/
@@ -17,9 +19,9 @@ vercel.json           ตั้งค่า build, redirect www → ราก, h
 
 ```bash
 npm ci            # ติดตั้ง (ครั้งแรก)
-npm run build     # สร้าง dist/ สำหรับ deploy
-npm run dev       # build แล้ว watch CSS ระหว่างแก้
-npm run preview   # เปิด dist/ ที่ http://127.0.0.1:5173
+npm run build     # สร้าง assets/css/styles.css แล้วคัดลอกทั้งหมดไป dist/ สำหรับ deploy
+npm run dev       # watch CSS ระหว่างแก้
+npm run preview   # เปิดเว็บที่ http://127.0.0.1:5173
 ```
 
 > โฟลเดอร์นี้อยู่ใน Google Drive ซึ่ง `npm install` เขียน `node_modules` ไม่ได้ (EBADF)
