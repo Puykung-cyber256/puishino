@@ -1,0 +1,14 @@
+{
+  "name": "puishino-dev",
+  "version": "1.0.0",
+  "private": true,
+  "description": "puishino.dev — Brewing Web Apps & Ideas",
+  "scripts": {
+    "build": "node scripts/build.mjs && tailwindcss -i src/styles.css -o dist/assets/css/styles.css --minify",
+    "dev": "node scripts/build.mjs && tailwindcss -i src/styles.css -o dist/assets/css/styles.css --watch",
+    "preview": "python -m http.server 5173 --bind 127.0.0.1 --directory dist"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.19"
+  }
+}

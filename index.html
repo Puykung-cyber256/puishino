@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>puishino — Brewing Web Apps &amp; Ideas</title>
+  <meta name="description" content="puishino.dev — เว็บแอป เดโม และงานทดลอง" />
+  <meta property="og:title" content="puishino — Brewing Web Apps & Ideas" />
+  <meta property="og:url" content="https://puishino.dev/" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta property="og:image" content="https://puishino.dev/assets/brand/og-cover.jpg" />
+  <link rel="icon" type="image/png" href="assets/brand/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/brand/puishino-mark.png" />
+  <meta name="theme-color" content="#0D3B66" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Noto+Sans+Thai:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="font-sans antialiased selection:bg-mint/25 selection:text-ocean overflow-x-hidden">
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="sticky top-0 z-40 w-full bg-cream/85 backdrop-blur-md border-b border-line/90">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-2 group">
+        <img src="assets/brand/puishino-mark.png" alt="" class="w-10 h-10 transition-transform duration-300 group-hover:-rotate-6" />
+        <span class="text-2xl font-extrabold tracking-tight leading-none">
+          <span class="text-ocean">pui</span><span class="text-gold">shino</span>
+        </span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-[15px] font-medium text-ocean">
+        <a href="#top" class="hover:text-teal transition-colors">Home</a>
+        <a href="#apps" class="hover:text-teal transition-colors">Apps</a>
+        <a href="#projects" class="hover:text-teal transition-colors">Demos</a>
+        <a href="#lab" class="hover:text-teal transition-colors">Lab</a>
+        <a href="#contact" class="px-5 py-2 rounded-full border-2 border-ocean hover:bg-ocean hover:text-cream transition-colors">Contact</a>
+      </nav>
+
+      <button id="mobileMenuBtn" type="button" aria-label="เปิดเมนู" aria-expanded="false" class="md:hidden p-2 rounded-xl border border-line bg-white text-ocean">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden border-t border-line/80 bg-cream px-4 py-3 space-y-1">
+      <a href="#top" class="block px-3 py-2.5 rounded-xl text-sm font-medium hover:bg-white">Home</a>
+      <a href="#apps" class="block px-3 py-2.5 rounded-xl text-sm font-medium hover:bg-white">Apps</a>
+      <a href="#projects" class="block px-3 py-2.5 rounded-xl text-sm font-medium hover:bg-white">Demos</a>
+      <a href="#lab" class="block px-3 py-2.5 rounded-xl text-sm font-medium hover:bg-white">Lab</a>
+      <a href="#contact" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-teal hover:bg-white">Contact</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ============ HERO ============ -->
+    <section class="relative overflow-hidden border-b border-line/80">
+      <div class="absolute inset-0 hero-pattern opacity-60 pointer-events-none"></div>
+
+      <!-- Brand waves (bottom-right), like the banner -->
+      <svg class="absolute right-0 bottom-0 w-[70%] max-w-[900px] h-auto pointer-events-none hidden md:block" viewBox="0 0 900 620" fill="none" preserveAspectRatio="xMaxYMax meet" aria-hidden="true">
+        <path d="M900 40C820 140 760 260 640 330C500 410 330 380 230 470C160 535 130 590 120 620H900Z" fill="#0D3B66"/>
+        <path d="M900 170C830 250 770 340 660 390C540 445 400 430 320 510C285 545 265 590 258 620H900Z" fill="#00A896"/>
+        <path d="M900 300C840 350 790 410 700 440C600 474 500 480 440 540C415 565 400 595 395 620H900Z" fill="#2EC4B6" opacity=".85"/>
+      </svg>
+
+      <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-20 sm:pt-20 sm:pb-28 grid lg:grid-cols-12 gap-12 items-center">
+        <!-- Copy -->
+        <div class="lg:col-span-6 relative z-10">
+          <p class="inline-flex items-center gap-2 font-mono text-sm text-ocean mb-6">
+            <span class="w-2.5 h-2.5 rounded-full bg-gold"></span> puishino.dev
+          </p>
+          <h1 class="text-5xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight leading-[1.02] text-ocean mb-6 relative z-0">
+            Brewing<br /><span class="marker relative z-0">Web Apps</span> &amp; Ideas
+          </h1>
+          <p class="text-xl sm:text-2xl text-ocean/90 mb-3 flex items-center gap-3">
+            เว็บแอป เดโม และงานทดลอง <span class="w-2.5 h-2.5 rounded-full bg-teal inline-block"></span>
+          </p>
+          <p class="text-base text-slate max-w-md mb-9 leading-relaxed">
+            พื้นที่รวมแอป เว็บไซต์ และไอเดียที่ลงมือทำจริง — ออกแบบให้ใช้ง่าย รวดเร็ว และปลอดภัย
+          </p>
+          <div class="flex flex-col sm:flex-row gap-3.5 mb-8">
+            <a href="#projects" class="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-ocean hover:bg-ocean-light text-cream font-semibold shadow-soft transition-all hover:-translate-y-0.5">
+              ดูผลงานทั้งหมด
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7-7 7M21 12H3"/></svg>
+            </a>
+            <a href="#lab" class="inline-flex items-center justify-center px-8 py-4 rounded-full border-2 border-teal text-teal hover:bg-teal hover:text-white font-semibold transition-all hover:-translate-y-0.5">
+              สำรวจ Lab
+            </a>
+          </div>
+          <ul class="flex flex-wrap gap-x-6 gap-y-2 font-mono text-[13px] text-ocean/80">
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-teal"></span>app.puishino.dev</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-teal"></span>demo.puishino.dev</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-teal"></span>lab.puishino.dev</li>
+          </ul>
+        </div>
+
+        <!-- Illustration: floating browser windows -->
+        <div class="lg:col-span-6 relative h-[380px] sm:h-[440px]" aria-hidden="true">
+          <!-- main window -->
+          <div class="float-a absolute left-[8%] top-[12%] w-[74%] bg-cream rounded-2xl border-2 border-ocean shadow-soft-lg overflow-hidden">
+            <div class="h-9 bg-ocean flex items-center gap-1.5 px-3">
+              <span class="w-2.5 h-2.5 rounded-full bg-[#F26B5B]"></span><span class="w-2.5 h-2.5 rounded-full bg-gold"></span><span class="w-2.5 h-2.5 rounded-full bg-teal"></span>
+            </div>
+            <div class="p-5 space-y-4">
+              <div class="flex items-center justify-between"><span class="w-7 h-7 rounded-full bg-sand"></span><span class="flex gap-2"><i class="w-8 h-2 rounded bg-sand"></i><i class="w-8 h-2 rounded bg-sand"></i><i class="w-8 h-2 rounded bg-sand"></i></span></div>
+              <div class="rounded-xl bg-sand/70 p-4 space-y-2"><i class="block w-2/5 h-3 rounded bg-[#E2D9CA]"></i><i class="block w-3/4 h-1.5 rounded bg-[#E2D9CA]"></i><i class="block w-1/2 h-1.5 rounded bg-[#E2D9CA]"></i><i class="block w-1/4 h-4 rounded-full bg-[#E2D9CA] mt-3"></i></div>
+              <div class="grid grid-cols-3 gap-3"><div class="h-20 rounded-lg border border-[#E2D9CA]"></div><div class="h-20 rounded-lg border border-[#E2D9CA]"></div><div class="h-20 rounded-lg border border-[#E2D9CA]"></div></div>
+            </div>
+          </div>
+          <!-- code window -->
+          <div class="float-b absolute right-0 top-0 w-[44%] bg-cream rounded-xl border-2 border-ocean shadow-soft-lg overflow-hidden">
+            <div class="h-7 border-b border-line flex items-center gap-1.5 px-2.5"><span class="w-2 h-2 rounded-full bg-[#F26B5B]"></span><span class="w-2 h-2 rounded-full bg-gold"></span><span class="w-2 h-2 rounded-full bg-teal"></span></div>
+            <pre class="font-mono text-[10px] sm:text-[11px] leading-relaxed p-3 text-ocean/80"><span class="text-teal">const</span> brew = {
+  beans: <span class="text-ember">'arabica'</span>,
+  ideas: <span class="text-ember">'∞'</span>,
+  ship: <span class="text-teal">true</span>,
+}</pre>
+          </div>
+          <!-- dashboard window -->
+          <div class="float-c absolute left-0 bottom-[2%] w-[42%] bg-cream rounded-xl border-2 border-ocean shadow-soft-lg overflow-hidden">
+            <div class="h-7 bg-teal flex items-center gap-1.5 px-2.5"><span class="w-2 h-2 rounded-full bg-[#F26B5B]"></span><span class="w-2 h-2 rounded-full bg-gold"></span><span class="w-2 h-2 rounded-full bg-cream"></span></div>
+            <div class="p-3 flex gap-3 items-center">
+              <div class="flex-1 space-y-1.5"><i class="block h-2 w-3/4 rounded bg-sand"></i><i class="block h-1.5 w-full rounded bg-sand"></i><i class="block h-1.5 w-2/3 rounded bg-sand"></i></div>
+              <svg class="w-12 h-12" viewBox="0 0 40 40"><circle cx="20" cy="20" r="15" fill="#E2D9CA"/><path d="M20 5A15 15 0 0 1 35 20H20Z" fill="#00A896"/></svg>
+            </div>
+          </div>
+          <!-- chart window -->
+          <div class="float-a absolute right-[2%] bottom-[6%] w-[36%] bg-cream rounded-xl border-2 border-ocean shadow-soft-lg p-3">
+            <i class="block h-2 w-1/2 rounded bg-sand mb-2"></i>
+            <svg viewBox="0 0 120 60" class="w-full"><g fill="#E9E1D3"><rect x="6" y="38" width="10" height="18"/><rect x="22" y="30" width="10" height="26"/><rect x="38" y="36" width="10" height="20"/><rect x="54" y="26" width="10" height="30"/><rect x="70" y="20" width="10" height="36"/><rect x="86" y="12" width="10" height="44"/></g><path d="M4 40L24 28L40 34L62 18L80 24L108 6" stroke="#0D3B66" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M100 5h9v9" stroke="#0D3B66" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>
+            <div class="flex justify-between items-center mt-1"><i class="h-1.5 w-1/2 rounded bg-sand"></i><i class="h-3 w-8 rounded-full bg-ocean"></i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SUBDOMAIN SPACES ============ -->
+    <section id="apps" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+      <div class="text-center mb-12 reveal">
+        <p class="text-xs font-bold uppercase tracking-widest text-teal mb-2">Three spaces · One brew</p>
+        <h2 class="text-3xl sm:text-4xl font-bold tracking-tight">พื้นที่ทั้ง 3 ของ puishino</h2>
+      </div>
+      <div class="grid md:grid-cols-3 gap-6">
+        <a href="#projects" data-jump="webapps" class="space-card reveal group bg-white rounded-3xl border border-line border-t-4 border-t-ocean p-7 hover:shadow-soft-lg hover:-translate-y-1 transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-ocean text-cream grid place-items-center mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M8 14h4"/></svg>
+          </div>
+          <p class="font-mono font-semibold text-ocean mb-1">app.puishino.dev</p>
+          <h3 class="text-lg font-bold mb-2">Apps</h3>
+          <p class="text-sm text-slate leading-relaxed">เว็บแอปที่ใช้งานได้จริง ระบบจัดการ เครื่องมือดิจิทัลสำหรับงานประจำวัน</p>
+          <span class="inline-flex items-center gap-1 mt-5 text-sm font-semibold text-teal group-hover:gap-2 transition-all">ดู Apps →</span>
+        </a>
+        <a href="#projects" data-jump="websites" class="space-card reveal group bg-white rounded-3xl border border-line border-t-4 border-t-teal p-7 hover:shadow-soft-lg hover:-translate-y-1 transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-teal text-white grid place-items-center mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M10 8.5l5.5 3.5-5.5 3.5z" fill="currentColor"/></svg>
+          </div>
+          <p class="font-mono font-semibold text-ocean mb-1">demo.puishino.dev</p>
+          <h3 class="text-lg font-bold mb-2">Demos</h3>
+          <p class="text-sm text-slate leading-relaxed">เว็บไซต์และ UI เดโม ให้ลองกดเล่นก่อนตัดสินใจ ดีไซน์คลีน อ่านง่าย</p>
+          <span class="inline-flex items-center gap-1 mt-5 text-sm font-semibold text-teal group-hover:gap-2 transition-all">ดู Demos →</span>
+        </a>
+        <a href="#projects" data-jump="experiments" id="lab" class="space-card reveal group bg-white rounded-3xl border border-line border-t-4 border-t-gold p-7 hover:shadow-soft-lg hover:-translate-y-1 transition-all scroll-mt-24">
+          <div class="w-12 h-12 rounded-2xl bg-gold/20 text-ocean grid place-items-center mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 3h6M10 3v6l-5.5 9.2A1.5 1.5 0 005.8 20.5h12.4a1.5 1.5 0 001.3-2.3L14 9V3"/><path d="M7.5 15h9"/></svg>
+          </div>
+          <p class="font-mono font-semibold text-ocean mb-1">lab.puishino.dev</p>
+          <h3 class="text-lg font-bold mb-2">Lab</h3>
+          <p class="text-sm text-slate leading-relaxed">งานทดลอง โค้ดสนุก ๆ และไอเดียที่กำลังบ่ม ก่อนจะกลายเป็นแอปจริง</p>
+          <span class="inline-flex items-center gap-1 mt-5 text-sm font-semibold text-teal group-hover:gap-2 transition-all">สำรวจ Lab →</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects" class="border-t border-line/80 bg-white/60 scroll-mt-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-24">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 reveal">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-widest text-teal mb-2">Selected Works</p>
+            <h2 class="text-3xl sm:text-4xl font-bold tracking-tight">ผลงานทั้งหมด</h2>
+            <p class="text-slate mt-1.5">เว็บแอป เว็บไซต์ และเครื่องมือเล็ก ๆ ที่ออกแบบให้ใช้ง่ายและคลีน</p>
+          </div>
+          <div role="tablist" aria-label="กรองประเภทผลงาน" class="inline-flex flex-wrap gap-1.5 p-1.5 rounded-2xl bg-white border border-line self-start md:self-auto">
+            <button type="button" role="tab" data-filter="all" class="filter-tab px-4 py-2 rounded-xl text-sm font-semibold transition-all">ทั้งหมด</button>
+            <button type="button" role="tab" data-filter="webapps" class="filter-tab px-4 py-2 rounded-xl text-sm font-semibold transition-all">Web Apps</button>
+            <button type="button" role="tab" data-filter="websites" class="filter-tab px-4 py-2 rounded-xl text-sm font-semibold transition-all">Websites</button>
+            <button type="button" role="tab" data-filter="experiments" class="filter-tab px-4 py-2 rounded-xl text-sm font-semibold transition-all">Experiments</button>
+          </div>
+        </div>
+        <div id="projectsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="border-t border-line/80">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-24 grid lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-5 reveal">
+          <div class="relative bg-white rounded-3xl border border-line p-8 pb-12 shadow-soft overflow-hidden">
+            <svg class="absolute -right-16 -bottom-16 w-48 opacity-60" viewBox="0 0 200 200" aria-hidden="true"><path d="M200 40C160 80 140 130 90 150C60 162 30 180 20 200H200Z" fill="#2EC4B6" opacity=".35"/><path d="M200 100C170 130 150 160 110 175C90 183 75 192 70 200H200Z" fill="#00A896" opacity=".5"/></svg>
+            <img src="assets/brand/puishino-logo.png" alt="โลโก้ puishino" class="relative w-44 mx-auto mb-6" />
+            <p class="relative text-center text-sm text-slate leading-relaxed">
+              ชื่อแบรนด์มาจากการเล่นคำ <strong class="text-ocean">Pui+Cappuccino</strong> —
+              สร้างงานดิจิทัลที่ <span class="text-ocean font-medium">อบอุ่น ใช้ง่าย และกลมกล่อมเหมือนกาแฟแก้วโปรด</span>
+            </p>
+          </div>
+        </div>
+        <div class="lg:col-span-7 reveal">
+          <p class="text-xs font-bold uppercase tracking-widest text-teal mb-2">About</p>
+          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight mb-4">พอร์ตโฟลิโอและงานทดลองเว็บ</h2>
+          <div class="flex flex-wrap gap-2 mb-6">
+            <span class="px-4 py-1.5 rounded-full bg-mint text-white text-sm font-semibold">Web Apps</span>
+            <span class="px-4 py-1.5 rounded-full bg-teal text-white text-sm font-semibold">UI Design</span>
+            <span class="px-4 py-1.5 rounded-full bg-mint text-white text-sm font-semibold">Code Experiments</span>
+          </div>
+          <ul class="space-y-3 text-slate mb-8">
+            <li class="flex gap-3"><span class="mt-2 w-2 h-2 rounded-full bg-ocean shrink-0"></span>พัฒนาเว็บแอปพลิเคชันและเครื่องมือดิจิทัล</li>
+            <li class="flex gap-3"><span class="mt-2 w-2 h-2 rounded-full bg-ocean shrink-0"></span>ระบบเดโมและพื้นที่ทดสอบไอเดีย (Lab)</li>
+            <li class="flex gap-3"><span class="mt-2 w-2 h-2 rounded-full bg-ocean shrink-0"></span>ออกแบบ UI/UX เน้นใช้งานง่าย รวดเร็ว ปลอดภัย</li>
+          </ul>
+          <p class="text-xs font-bold uppercase tracking-widest text-slate/70 mb-3">Tools in the cup</p>
+          <div class="flex flex-wrap gap-2 font-mono text-xs">
+            <span class="px-3 py-1.5 rounded-lg bg-white border border-line">HTML/CSS/JS</span>
+            <span class="px-3 py-1.5 rounded-lg bg-white border border-line">Tailwind CSS</span>
+            <span class="px-3 py-1.5 rounded-lg bg-white border border-line">Google Apps Script</span>
+            <span class="px-3 py-1.5 rounded-lg bg-white border border-line">Google Sheets</span>
+            <span class="px-3 py-1.5 rounded-lg bg-white border border-line">Cloudflare</span>
+            <span class="px-3 py-1.5 rounded-lg bg-white border border-line">n8n</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BRAND PALETTE (mockup reference) ============ -->
+    <section id="brand" class="border-t border-line/80 bg-white/60">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+        <div class="mb-10 reveal">
+          <p class="text-xs font-bold uppercase tracking-widest text-teal mb-2">Brand Kit</p>
+          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight">สีแบรนด์ puishino</h2>
+          <p class="text-slate mt-1.5">คลิกที่สีเพื่อคัดลอกโค้ด HEX</p>
+        </div>
+        <div id="palette" class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-4 reveal"></div>
+        <div class="grid sm:grid-cols-3 gap-4 mt-8 reveal">
+          <div class="rounded-2xl border border-line bg-white p-5">
+            <p class="text-xs text-slate mb-1">Display / Body (EN)</p>
+            <p class="text-2xl font-extrabold">Plus Jakarta Sans</p>
+          </div>
+          <div class="rounded-2xl border border-line bg-white p-5">
+            <p class="text-xs text-slate mb-1">ภาษาไทย</p>
+            <p class="text-2xl font-semibold">Noto Sans Thai</p>
+          </div>
+          <div class="rounded-2xl border border-line bg-white p-5">
+            <p class="text-xs text-slate mb-1">Code / URL</p>
+            <p class="text-2xl font-mono font-semibold">JetBrains Mono</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ CONTACT / FOOTER ============ -->
+  <footer id="contact" class="relative bg-ocean text-cream overflow-hidden">
+    <svg class="absolute right-0 top-0 w-[60%] max-w-[760px] pointer-events-none" viewBox="0 0 760 240" fill="none" aria-hidden="true">
+      <path d="M760 0V150C680 120 600 170 500 190C400 210 330 180 260 200C200 216 160 240 160 240H760Z" fill="#1E6E8A" opacity=".55" transform="scale(1,-1) translate(0,-240)"/>
+      <path d="M760 0V100C690 80 620 120 540 140C460 160 400 140 340 155C300 165 280 180 270 190" stroke="#2EC4B6" stroke-width="3" opacity=".7" transform="scale(1,-1) translate(0,-240)"/>
+    </svg>
+    <div class="relative z-10 h-1.5 bg-gold"></div>
+    <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-10 pb-12 border-b border-white/15">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-widest text-gold mb-2">Contact</p>
+          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight mb-3">ชวนคุยเรื่องงานหรือไอเดียใหม่ ๆ</h2>
+          <ul class="space-y-2 text-cream/85 text-sm">
+            <li class="flex items-center gap-3"><svg class="w-4 h-4 text-mint" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 8l7.9 5.3a2 2 0 002.2 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>hi@puishino.dev</li>
+            <li class="flex items-center gap-3"><svg class="w-4 h-4 text-mint" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6.5 2 12c0 4.4 2.9 8.2 6.8 9.5.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.3-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.6 0 0 .8-.3 2.8 1a9.6 9.6 0 015 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.6.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 4.9.4.3.7.9.7 1.9v2.7c0 .3.2.6.7.5A10 10 0 0022 12c0-5.5-4.5-10-10-10z"/></svg>github.com/puishino</li>
+            <li class="flex items-center gap-3"><svg class="w-4 h-4 text-mint" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2a7 7 0 00-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 00-7-7zm0 9.5A2.5 2.5 0 1112 6.5a2.5 2.5 0 010 5z"/></svg>Bangkok, Thailand</li>
+          </ul>
+        </div>
+        <div class="flex flex-col sm:flex-row gap-3">
+          <button id="copyEmailBtn" type="button" class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-full bg-teal hover:bg-teal-dark text-white font-semibold text-sm transition-colors">
+            คัดลอกอีเมล
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+          </button>
+          <a href="https://github.com/puishino" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-6 py-3.5 rounded-full bg-white/10 hover:bg-white/20 border border-white/25 font-semibold text-sm transition-colors">GitHub ↗</a>
+        </div>
+      </div>
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-cream/70">
+        <div class="flex items-center gap-2">
+          <span class="w-8 h-8 rounded-lg bg-cream grid place-items-center"><img src="assets/brand/puishino-mark.png" alt="" class="w-6 h-6" /></span>
+          <span class="font-bold text-sm text-cream">pui<span class="text-gold">shino</span></span>
+          <span class="hidden sm:inline">· Brewing Web Apps &amp; Ideas</span>
+        </div>
+        <p class="font-mono">© 2026 puishino.dev</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ PROJECT MODAL ============ -->
+  <div id="projectModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div id="modalBackdrop" class="modal-backdrop absolute inset-0 bg-ocean/65 backdrop-blur-sm opacity-0"></div>
+    <div id="modalPanel" class="modal-panel relative z-10 w-full max-w-lg bg-white rounded-3xl border border-line shadow-2xl overflow-hidden opacity-0 scale-95">
+      <div id="modalCover" class="h-44 w-full"></div>
+      <div class="p-6 sm:p-7">
+        <div class="flex items-start justify-between gap-4 mb-3">
+          <div>
+            <span id="modalCategory" class="inline-block px-2.5 py-1 rounded-full bg-mint/20 text-teal-dark text-[11px] font-bold uppercase tracking-wider mb-2"></span>
+            <h3 id="modalTitle" class="text-2xl font-bold leading-tight"></h3>
+          </div>
+          <button id="closeModalBtn" type="button" aria-label="ปิดหน้าต่าง" class="p-2 rounded-xl text-slate hover:bg-cream">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M6 18L18 6M6 6l12 12"/></svg>
+          </button>
+        </div>
+        <p id="modalDesc" class="text-sm text-slate leading-relaxed mb-4"></p>
+        <div id="modalTags" class="flex flex-wrap gap-2 mb-6"></div>
+        <div class="flex items-center justify-between gap-3 pt-4 border-t border-line">
+          <span id="modalSubdomain" class="font-mono text-xs font-semibold truncate"></span>
+          <div class="flex gap-2 shrink-0">
+            <a id="modalGithub" href="#" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl border border-line text-xs font-semibold hover:bg-cream">GitHub</a>
+            <a id="modalLive" href="#" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-teal hover:bg-teal-dark text-white text-xs font-semibold">เปิดเว็บจริง ↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" role="status" aria-live="polite" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 translate-y-3 transition-all duration-300">
+    <div class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-ocean text-cream text-sm font-medium shadow-lg border border-white/15">
+      <svg class="w-4 h-4 text-mint" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+      <span id="toastText"></span>
+    </div>
+  </div>
+
+  <script>
+    // ---------- Data ----------
+    const cover = (bg, inner, extra = '') => `
+      <div class="w-full h-full flex items-center justify-center relative overflow-hidden" style="background:${bg}">
+        ${extra}<svg class="w-28 h-28 relative z-10" viewBox="0 0 120 120" fill="none">${inner}</svg>
+      </div>`;
+
+    const projects = [
+      {
+        id: 'race-water', title: 'Race Water Calculator', category: 'webapps', categoryLabel: 'Web App', live: true,
+        description: 'คำนวณน้ำสำหรับงานวิ่ง — วางแผนจุดน้ำ จำนวนแก้ว ขวดน้ำ 1.5L น้ำสปอนเซอร์ และถังแช่น้ำแข็ง ตามจำนวนนักวิ่ง พร้อมบันทึกงานไว้ใช้ซ้ำ',
+        tags: ['Event Planning', 'Mobile-first', 'Vercel'], subdomain: 'water-cal-app.vercel.app',
+        liveUrl: 'https://water-cal-app.vercel.app/', githubUrl: '',
+        coverSvg: cover('#E6F4F1', `<path d="M60 18C60 18 34 48 34 68a26 26 0 0052 0C86 48 60 18 60 18Z" fill="#00A896"/><path d="M60 30C60 30 42 52 42 67a18 18 0 0036 0C78 52 60 30 60 30Z" fill="#2EC4B6"/><path d="M50 70a10 10 0 0010 10" stroke="#FAF7F2" stroke-width="4" stroke-linecap="round"/><rect x="84" y="78" width="22" height="26" rx="4" fill="#fff" stroke="#0D3B66" stroke-width="2.5"/><path d="M84 86h22" stroke="#0D3B66" stroke-width="2"/><rect x="14" y="84" width="16" height="20" rx="3" fill="#F4B400"/>`,
+          `<div class="absolute -right-8 -top-8 w-32 h-32 rounded-full bg-mint/25"></div><div class="absolute -left-6 -bottom-10 w-28 h-28 rounded-full bg-ocean/10"></div>`)
+      },
+      {
+        id: 'drivehub', title: 'DriveHub 24', category: 'webapps', categoryLabel: 'Web App', live: true,
+        description: 'ศูนย์รวมไฟล์ดาวน์โหลด แบ่งหมวดหมู่เป็นโฟลเดอร์ ค้นหาไฟล์ได้ทั้งคลัง ดาวน์โหลดไฟล์สาธารณะได้ทันทีโดยไม่ต้องล็อกอิน และมีระบบอัปโหลดสำหรับแอดมิน',
+        tags: ['File Sharing', 'Upload', 'Vercel'], subdomain: 'pic-updowns.vercel.app',
+        liveUrl: 'https://pic-updowns.vercel.app', githubUrl: '',
+        coverSvg: cover('#0D3B66', `<path d="M20 40a8 8 0 018-8h20l8 8h36a8 8 0 018 8v36a8 8 0 01-8 8H28a8 8 0 01-8-8Z" fill="#134A7E" stroke="#2EC4B6" stroke-width="2"/><path d="M60 52v24M50 66l10 10 10-10" stroke="#FAF7F2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="82" y="22" width="22" height="14" rx="7" fill="#00A896"/><text x="93" y="32.5" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="Plus Jakarta Sans">24</text>`,
+          `<div class="absolute -right-6 -bottom-6 w-32 h-32 rounded-full bg-teal/30"></div>`)
+      },
+    ];
+
+    const palette = [
+      { name: 'Ocean',   hex: '#0D3B66', role: 'Primary / Text', dark: true },
+      { name: 'Slate',   hex: '#3A5A78', role: 'Body text', dark: true },
+      { name: 'Teal',    hex: '#00A896', role: 'Accent / CTA', dark: true },
+      { name: 'Mint',    hex: '#2EC4B6', role: 'Highlight', dark: false },
+      { name: 'Gold',    hex: '#F4B400', role: '"shino" / Spark', dark: false },
+      { name: 'Ember',   hex: '#F27D16', role: 'Steam (logo)', dark: false },
+      { name: 'Cream',   hex: '#FAF7F2', role: 'Background', dark: false },
+      { name: 'Line',    hex: '#DCE6EE', role: 'Borders', dark: false },
+    ];
+
+    // ---------- Toast ----------
+    const toast = document.getElementById('toast');
+    const toastText = document.getElementById('toastText');
+    let toastTimer;
+    function showToast(msg) {
+      toastText.textContent = msg;
+      toast.classList.remove('opacity-0', 'translate-y-3');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.add('opacity-0', 'translate-y-3'), 2400);
+    }
+    async function copyText(text) {
+      try { await navigator.clipboard.writeText(text); }
+      catch {
+        const t = document.createElement('textarea');
+        t.value = text; t.style.position = 'fixed'; t.style.opacity = '0';
+        document.body.appendChild(t); t.select(); document.execCommand('copy'); t.remove();
+      }
+    }
+
+    // ---------- Projects ----------
+    const grid = document.getElementById('projectsGrid');
+    const tabs = document.querySelectorAll('.filter-tab');
+
+    function setActiveTab(filter) {
+      tabs.forEach(t => {
+        const on = t.dataset.filter === filter;
+        t.setAttribute('aria-selected', on);
+        t.classList.toggle('bg-ocean', on);
+        t.classList.toggle('text-cream', on);
+        t.classList.toggle('text-slate', !on);
+      });
+    }
+
+    // Hide filter tabs for categories that have no projects yet
+    const hasCategory = f => f === 'all' || projects.some(p => p.category === f);
+    tabs.forEach(t => t.classList.toggle('hidden', !hasCategory(t.dataset.filter)));
+
+    function renderProjects(filter = 'all') {
+      if (!hasCategory(filter)) filter = 'all';
+      setActiveTab(filter);
+      const list = filter === 'all' ? projects : projects.filter(p => p.category === filter);
+      grid.classList.toggle('lg:grid-cols-3', list.length > 2);
+      grid.innerHTML = list.map(p => `
+        <article data-id="${p.id}" tabindex="0" class="project-card group bg-white rounded-3xl border border-line overflow-hidden hover:shadow-soft-lg hover:-translate-y-1 transition-all duration-300 flex flex-col cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-teal">
+          <div class="h-44 overflow-hidden border-b border-line/80">
+            <div class="w-full h-full transition-transform duration-500 group-hover:scale-105">${p.coverSvg}</div>
+          </div>
+          <div class="p-6 flex flex-col flex-1">
+            <div class="flex items-center justify-between gap-2 mb-2.5">
+              <span class="flex items-center gap-1.5"><span class="px-2.5 py-1 rounded-full bg-cream border border-line text-[11px] font-bold text-teal uppercase tracking-wider">${p.categoryLabel}</span>${p.live ? '<span class="inline-flex items-center gap-1 px-2 py-1 rounded-full bg-teal/10 text-teal-dark text-[10px] font-bold uppercase tracking-wider"><span class="w-1.5 h-1.5 rounded-full bg-teal animate-pulse"></span>Live</span>' : ''}</span>
+              <span class="font-mono text-[11px] text-slate/80 truncate">${p.subdomain}</span>
+            </div>
+            <h3 class="text-lg font-bold mb-1.5 group-hover:text-teal transition-colors">${p.title}</h3>
+            <p class="text-sm text-slate leading-relaxed mb-4 flex-1">${p.description}</p>
+            <div class="flex flex-wrap gap-1.5">
+              ${p.tags.map(t => `<span class="px-2.5 py-1 rounded-lg bg-cream text-ocean/85 text-[11px] font-medium">${t}</span>`).join('')}
+            </div>
+          </div>
+        </article>`).join('');
+    }
+
+    grid.addEventListener('click', e => {
+      const card = e.target.closest('.project-card');
+      if (card) openModal(projects.find(p => p.id === card.dataset.id));
+    });
+    grid.addEventListener('keydown', e => {
+      const card = e.target.closest('.project-card');
+      if (card && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); openModal(projects.find(p => p.id === card.dataset.id)); }
+    });
+    tabs.forEach(t => t.addEventListener('click', () => renderProjects(t.dataset.filter)));
+    document.querySelectorAll('[data-jump]').forEach(a => a.addEventListener('click', () => renderProjects(a.dataset.jump)));
+
+    // ---------- Modal ----------
+    const modal = document.getElementById('projectModal');
+    const backdrop = document.getElementById('modalBackdrop');
+    const panel = document.getElementById('modalPanel');
+    let lastFocus = null;
+
+    function openModal(p) {
+      lastFocus = document.activeElement;
+      document.getElementById('modalCover').innerHTML = p.coverSvg;
+      document.getElementById('modalCategory').textContent = p.categoryLabel;
+      document.getElementById('modalTitle').textContent = p.title;
+      document.getElementById('modalDesc').textContent = p.description;
+      document.getElementById('modalSubdomain').textContent = p.subdomain;
+      document.getElementById('modalLive').href = p.liveUrl;
+      const gh = document.getElementById('modalGithub');
+      gh.href = p.githubUrl || '#';
+      gh.classList.toggle('hidden', !p.githubUrl);
+      document.getElementById('modalTags').innerHTML = p.tags.map(t => `<span class="px-3 py-1 rounded-full bg-cream border border-line text-xs font-medium">${t}</span>`).join('');
+      modal.classList.replace('hidden', 'flex');
+      document.body.classList.add('overflow-hidden');
+      requestAnimationFrame(() => {
+        backdrop.classList.remove('opacity-0');
+        panel.classList.remove('opacity-0', 'scale-95');
+        document.getElementById('closeModalBtn').focus();
+      });
+    }
+    function closeModal() {
+      backdrop.classList.add('opacity-0');
+      panel.classList.add('opacity-0', 'scale-95');
+      document.body.classList.remove('overflow-hidden');
+      setTimeout(() => { modal.classList.replace('flex', 'hidden'); lastFocus && lastFocus.focus(); }, 200);
+    }
+    document.getElementById('closeModalBtn').addEventListener('click', closeModal);
+    backdrop.addEventListener('click', closeModal);
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeModal(); });
+
+    // ---------- Palette ----------
+    document.getElementById('palette').innerHTML = palette.map(c => `
+      <button type="button" data-hex="${c.hex}" class="swatch text-left rounded-2xl border border-line bg-white overflow-hidden hover:shadow-soft hover:-translate-y-0.5 transition-all">
+        <div class="h-20 flex items-end p-3" style="background:${c.hex}">
+          <span class="text-[11px] font-semibold ${c.dark ? 'text-white/90' : 'text-ocean/80'}">${c.role}</span>
+        </div>
+        <div class="p-3">
+          <p class="text-sm font-bold">${c.name}</p>
+          <p class="font-mono text-xs text-slate">${c.hex}</p>
+        </div>
+      </button>`).join('');
+    document.getElementById('palette').addEventListener('click', e => {
+      const s = e.target.closest('.swatch');
+      if (s) { copyText(s.dataset.hex); showToast(`คัดลอก ${s.dataset.hex} แล้ว`); }
+    });
+
+    // ---------- Misc ----------
+    document.getElementById('copyEmailBtn').addEventListener('click', () => {
+      copyText('hi@puishino.dev'); showToast('คัดลอกอีเมล hi@puishino.dev แล้ว');
+    });
+
+    const menuBtn = document.getElementById('mobileMenuBtn');
+    const menu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => {
+      const open = menu.classList.toggle('hidden') === false;
+      menuBtn.setAttribute('aria-expanded', open);
+    });
+    menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.classList.add('hidden')));
+
+    const io = new IntersectionObserver(entries => entries.forEach(en => {
+      if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+    }), { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+    renderProjects('all');
+  </script>
+</body>
+</html>
